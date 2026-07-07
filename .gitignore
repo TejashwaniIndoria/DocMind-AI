@@ -1,0 +1,22 @@
+# API keys
+.env
+backend/.env
+
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+faiss_index/
+backend/faiss_index/
+
+# Uploaded files
+uploads/
+backend/uploads/
+
+# IDE
+.vscode/
+.idea/

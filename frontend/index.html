@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DocMind AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <div class="header">
+
+        <h1>🤖 DocMind AI</h1>
+
+        <p>
+            Intelligent document analysis powered by AI
+        </p>
+
+    </div>
+
+
+
+    <div class="card upload-card">
+
+
+        <h2>📄 Upload Document</h2>
+
+
+        <p class="subtitle">
+            Upload a PDF and ask questions about its content
+        </p>
+
+
+        <div class="upload-area">
+
+
+            <input 
+                type="file" 
+                id="pdfFile"
+                accept=".pdf"
+            >
+
+
+            <button id="uploadBtn">
+                Upload PDF
+            </button>
+
+
+        </div>
+
+
+        <div id="uploadStatus"></div>
+
+
+    </div>
+
+
+
+
+
+    <div class="card chat-card">
+
+
+        <h2>💬 Chat with your Document</h2>
+
+
+
+        <div id="answer" class="chat-box">
+
+            <div class="welcome">
+
+                👋 Upload a PDF and start asking questions!
+
+            </div>
+
+        </div>
+
+
+
+
+        <div class="question-area">
+
+
+            <input 
+                type="text"
+                id="question"
+                placeholder="Ask something about your document..."
+            >
+
+
+            <button id="askBtn">
+                Ask
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
